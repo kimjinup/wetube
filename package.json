@@ -1,0 +1,29 @@
+{
+  "name": "wetube",
+  "version": "1.0.0",
+  "description": "The best way to watch videos",
+  "homepage": "https://github.com/kimjinup/wetube#readme",
+  "bugs": {
+    "url": "https://github.com/kimjinup/wetube/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kimjinup/wetube.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "mon": "nodemon index.js"
+  },
+  "dependencies": {
+    "@types/node": "^26.2.0",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
